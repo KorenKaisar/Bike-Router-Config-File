@@ -8,7 +8,7 @@
       "preference": "Default route preference. Also in Settings.",
       "unmappedLengthEstimate": "Before streets are looked up, an unmapped stretch is assumed this many times longer than the straight line."
     },
-    "maxUnmapped": 250,
+    "maxUnmapped": 500,
     "maxUnmappedSlider": 1000,
     "preference": "balanced",
     "pathTypes": {
@@ -146,7 +146,7 @@
     "offRouteMax": 80,
     "wrongWayAngle": 110,
     "wrongWayFixes": 3,
-    "speedKmh": 16,
+    "speedKmh": 18,
     "speedGaugeSeconds": 3
   },
   "guidance": {
