@@ -1,0 +1,252 @@
+{
+  "_about": "Gush Dan Bike Router configuration. Keys starting with “_” are explanations and are ignored. Leave out anything you don’t want to change.",
+  "version": 1,
+  "routing": {
+    "_help": {
+      "maxUnmapped": "Longest unmapped connection, in metres (straight line), that a route may cross between mapped paths. 0 = stay strictly on the map. Also in Settings.",
+      "maxUnmappedSlider": "Upper end of the “Unmapped connections” slider in Settings, in meters (up to 1000).",
+      "preference": "Default route preference. Also in Settings.",
+      "unmappedLengthEstimate": "Before streets are looked up, an unmapped stretch is assumed this many times longer than the straight line."
+    },
+    "maxUnmapped": 250,
+    "maxUnmappedSlider": 1000,
+    "preference": "balanced",
+    "pathTypes": {
+      "_help": {
+        "path": "Ride on bike paths. Also in Settings.",
+        "quiet": "Ride on quiet streets. Also in Settings.",
+        "road": "Ride on recommended roads. Also in Settings.",
+        "dirt": "Ride on dirt roads. Also in Settings.",
+        "link": "Ride on bridges & crossings. Also in Settings.",
+        "walk": "Ride on pedestrian streets. Also in Settings.",
+        "danger": "Ride on dangerous roads. Also in Settings.",
+        "planned": "Ride on planned paths. Also in Settings."
+      },
+      "path": true,
+      "quiet": true,
+      "road": true,
+      "dirt": true,
+      "link": true,
+      "walk": true,
+      "danger": false,
+      "planned": false
+    },
+    "costs": {
+      "safest": {
+        "_help": {
+          "path": "“safest”: cost per meter of bike paths (1 = a bike path).",
+          "quiet": "“safest”: cost per meter of quiet streets (1 = a bike path).",
+          "road": "“safest”: cost per meter of recommended roads (1 = a bike path).",
+          "dirt": "“safest”: cost per meter of dirt roads (1 = a bike path).",
+          "link": "“safest”: cost per meter of bridges & crossings (1 = a bike path).",
+          "walk": "“safest”: cost per meter of pedestrian streets (1 = a bike path).",
+          "danger": "“safest”: cost per meter of dangerous roads (1 = a bike path).",
+          "planned": "“safest”: cost per meter of planned paths (1 = a bike path).",
+          "unmappedFactor": "“safest”: cost per meter of an unmapped connection.",
+          "unmappedFixed": "“safest”: extra cost per unmapped connection, in meters.",
+          "turn": "“safest”: cost of a sharp turn, in meters (1.5× for very sharp turns)."
+        },
+        "path": 1,
+        "quiet": 1.15,
+        "road": 1.6,
+        "dirt": 1.4,
+        "link": 1,
+        "walk": 1.5,
+        "danger": 6,
+        "planned": 1.3,
+        "unmappedFactor": 3.5,
+        "unmappedFixed": 60,
+        "turn": 40
+      },
+      "balanced": {
+        "_help": {
+          "path": "“balanced”: cost per metre of bike paths (1 = a bike path).",
+          "quiet": "“balanced”: cost per metre of quiet streets (1 = a bike path).",
+          "road": "“balanced”: cost per metre of recommended roads (1 = a bike path).",
+          "dirt": "“balanced”: cost per metre of dirt roads (1 = a bike path).",
+          "link": "“balanced”: cost per metre of bridges & crossings (1 = a bike path).",
+          "walk": "“balanced”: cost per metre of pedestrian streets (1 = a bike path).",
+          "danger": "“balanced”: cost per metre of dangerous roads (1 = a bike path).",
+          "planned": "“balanced”: cost per metre of planned paths (1 = a bike path).",
+          "unmappedFactor": "“balanced”: cost per metre of an unmapped connection.",
+          "unmappedFixed": "“balanced”: extra cost per unmapped connection, in metres.",
+          "turn": "“balanced”: cost of a sharp turn, in metres (1.5× for very sharp turns)."
+        },
+        "path": 1,
+        "quiet": 1.05,
+        "road": 1.15,
+        "dirt": 1.25,
+        "link": 1,
+        "walk": 1.4,
+        "danger": 3,
+        "planned": 1.2,
+        "unmappedFactor": 2,
+        "unmappedFixed": 30,
+        "turn": 30
+      },
+      "shortest": {
+        "_help": {
+          "path": "“shortest”: cost per metre of bike paths (1 = a bike path).",
+          "quiet": "“shortest”: cost per metre of quiet streets (1 = a bike path).",
+          "road": "“shortest”: cost per metre of recommended roads (1 = a bike path).",
+          "dirt": "“shortest”: cost per metre of dirt roads (1 = a bike path).",
+          "link": "“shortest”: cost per metre of bridges & crossings (1 = a bike path).",
+          "walk": "“shortest”: cost per metre of pedestrian streets (1 = a bike path).",
+          "danger": "“shortest”: cost per metre of dangerous roads (1 = a bike path).",
+          "planned": "“shortest”: cost per metre of planned paths (1 = a bike path).",
+          "unmappedFactor": "“shortest”: cost per metre of an unmapped connection.",
+          "unmappedFixed": "“shortest”: extra cost per unmapped connection, in metres.",
+          "turn": "“shortest”: cost of a sharp turn, in metres (1.5× for very sharp turns)."
+        },
+        "path": 1,
+        "quiet": 1,
+        "road": 1,
+        "dirt": 1.05,
+        "link": 1,
+        "walk": 1.1,
+        "danger": 1.3,
+        "planned": 1,
+        "unmappedFactor": 1.3,
+        "unmappedFixed": 10,
+        "turn": 12
+      }
+    },
+    "unmappedLengthEstimate": 1.25
+  },
+  "alternatives": {
+    "_help": {
+      "max": "Most alternative routes to suggest (0 = none).",
+      "extraKm": "An alternative may be at most this many km longer than the recommended route…",
+      "extraShare": "…and at most this share longer (0.5 = 50%), whichever is smaller.",
+      "minDifferent": "Share of an alternative that must run elsewhere than every other route (0.3 = 30%).",
+      "minSection": "Length of the continuous different section an alternative needs, in metres (or a quarter of the trip, if shorter).",
+      "maxCostRatio": "An alternative’s cost under your preference may be at most this many times the recommended route’s."
+    },
+    "max": 3,
+    "extraKm": 3,
+    "extraShare": 0.5,
+    "minDifferent": 0.3,
+    "minSection": 500,
+    "maxCostRatio": 1.45
+  },
+  "riding": {
+    "_help": {
+      "zoom": "Zoom when a ride starts. Zooming during a ride changes it for the next ride.",
+      "tilt": "How far the map tilts while riding, in degrees (0 = flat).",
+      "offRouteMin": "You count as off the route beyond this distance from it, in metres…",
+      "offRouteMax": "…or up to this distance when the GPS is imprecise.",
+      "wrongWayAngle": "Riding more than this many degrees against the route counts as the wrong way…",
+      "wrongWayFixes": "…for this many GPS updates in a row.",
+      "speedKmh": "Your usual speed, for time estimates, in km/h. Also in Settings.",
+      "speedGaugeSeconds": "How often the speed gauge updates, in seconds."
+    },
+    "zoom": 18.3,
+    "tilt": 50,
+    "offRouteMin": 45,
+    "offRouteMax": 80,
+    "wrongWayAngle": 110,
+    "wrongWayFixes": 3,
+    "speedKmh": 16,
+    "speedGaugeSeconds": 3
+  },
+  "guidance": {
+    "_help": {
+      "mode": "Turn guidance. Also in Settings.",
+      "sound": "Chime sound. Also in Settings.",
+      "voiceLanguage": "Voice language (he includes path names). Also in Settings.",
+      "announceFrom": "Voice guidance starts at most this many metres before a turn.",
+      "chimeSeconds": "The chime plays about this many seconds before a turn (at your current speed)."
+    },
+    "mode": "chimes",
+    "sound": "bikebell",
+    "voiceLanguage": "he",
+    "announceFrom": 100,
+    "chimeSeconds": 9
+  },
+  "display": {
+    "_help": {
+      "appTheme": "Light or dark panels and buttons; “system” follows the phone. Also in Settings.",
+      "mapTheme": "Light or dark map; “app” follows the app theme. Also in Settings.",
+      "showBikeMap": "Show the bike map’s lines on the map. Also in Settings."
+    },
+    "appTheme": "system",
+    "mapTheme": "app",
+    "showBikeMap": true
+  },
+  "mapBackground": {
+    "_help": {
+      "cartoKey": "CARTO basemaps key (empty = OpenStreetMap). Keep it out of configs you share publicly. Also in Settings."
+    },
+    "cartoKey": ""
+  },
+  "colors": {
+    "mapLight": {
+      "_help": {
+        "route": "Colour on a light map: the selected route.",
+        "alternative": "Colour on a light map: alternative routes.",
+        "ridden": "Colour on a light map: the part you’ve ridden.",
+        "riddenOutline": "Colour on a light map: outline of the ridden part.",
+        "unmapped": "Colour on a light map: unmapped stretches."
+      },
+      "route": "#D6246E",
+      "alternative": "#c8849d",
+      "ridden": "#ecb6cb",
+      "riddenOutline": "#fbeff4",
+      "unmapped": "#8A94A0"
+    },
+    "mapDark": {
+      "_help": {
+        "route": "Colour on a dark map: the selected route.",
+        "alternative": "Colour on a dark map: alternative routes.",
+        "ridden": "Colour on a dark map: the part you’ve ridden.",
+        "riddenOutline": "Colour on a dark map: outline of the ridden part.",
+        "unmapped": "Colour on a dark map: unmapped stretches."
+      },
+      "route": "#FF4F8F",
+      "alternative": "#9c6b80",
+      "ridden": "#7d4a5f",
+      "riddenOutline": "#3a2a33",
+      "unmapped": "#8A94A0"
+    },
+    "pathTypes": {
+      "_help": {
+        "path": "Colour of bike paths on the map.",
+        "quiet": "Colour of quiet streets on the map.",
+        "road": "Colour of recommended roads on the map.",
+        "dirt": "Colour of dirt roads on the map.",
+        "link": "Colour of bridges & crossings on the map.",
+        "walk": "Colour of pedestrian streets on the map.",
+        "danger": "Colour of dangerous roads on the map.",
+        "planned": "Colour of planned paths on the map."
+      },
+      "path": "#2554C7",
+      "quiet": "#0E9F8E",
+      "road": "#4FA3E3",
+      "dirt": "#B7852B",
+      "link": "#7B3FB6",
+      "walk": "#7E8F4E",
+      "danger": "#E04A3A",
+      "planned": "#E8A100"
+    },
+    "appLight": {
+      "_help": {
+        "controlIcon": "Map buttons with light panels: zoom and compass button icons.",
+        "compassNorth": "Map buttons with light panels: north half of the compass needle.",
+        "compassSouth": "Map buttons with light panels: south half of the compass needle."
+      },
+      "controlIcon": "#1B2A3A",
+      "compassNorth": "#D6246E",
+      "compassSouth": "#9AA5B1"
+    },
+    "appDark": {
+      "_help": {
+        "controlIcon": "Map buttons with dark panels: zoom and compass button icons.",
+        "compassNorth": "Map buttons with dark panels: north half of the compass needle.",
+        "compassSouth": "Map buttons with dark panels: south half of the compass needle."
+      },
+      "controlIcon": "#E9EEF2",
+      "compassNorth": "#FF4F8F",
+      "compassSouth": "#6B7785"
+    }
+  }
+}
