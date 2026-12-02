@@ -165,10 +165,12 @@
   },
   "display": {
     "_help": {
+      "theme": "Color theme: the id of one of the themes in the “themes” section (e.g. pink or sunset). Also in Settings.",
       "appTheme": "Light or dark panels and buttons; “system” follows the phone. Also in Settings.",
       "mapTheme": "Light or dark map; “app” follows the app theme. Also in Settings.",
       "showBikeMap": "Show the bike map’s lines on the map. Also in Settings."
     },
+    "theme": "pink",
     "appTheme": "system",
     "mapTheme": "app",
     "showBikeMap": true
@@ -179,74 +181,208 @@
     },
     "cartoKey": ""
   },
-  "colors": {
-    "mapLight": {
-      "_help": {
-        "route": "Color on a light map: the selected route.",
-        "alternative": "Color on a light map: alternative routes.",
-        "ridden": "Color on a light map: the part you’ve ridden.",
-        "riddenOutline": "Color on a light map: outline of the ridden part.",
-        "unmapped": "Color on a light map: unmapped stretches."
+  "themes": {
+    "_about": "Color themes. Each theme has an id (lowercase letters, digits and “-”), a name shown in Settings, and a light and a dark version. Colors a theme leaves out come from Pink. tools/theme-editor.html edits these visually.",
+    "_help": {
+      "app": {
+        "accent": "Buttons, selected options, the selected route’s bubble and the destination pin",
+        "onAccent": "Text and icons on accent-colored buttons",
+        "start": "The start point and switches that are on",
+        "panel": "Panel and button background",
+        "subtleFill": "Soft backgrounds (search fields, highlighted rows)",
+        "divider": "Lines between rows and button borders",
+        "text": "Main text",
+        "secondaryText": "Secondary text",
+        "mutedText": "Hints and small print",
+        "banner": "Navigation banner background",
+        "bannerText": "Navigation banner text",
+        "offRoute": "“Off route” warning in the banner",
+        "controlIcon": "Zoom and compass button icons",
+        "compassNorth": "North half of the compass needle",
+        "compassSouth": "South half of the compass needle"
       },
-      "route": "#D6246E",
-      "alternative": "#c8849d",
-      "ridden": "#ecb6cb",
-      "riddenOutline": "#fbeff4",
-      "unmapped": "#8A94A0"
+      "map": {
+        "route": "The selected route",
+        "routeOutline": "Outline around routes",
+        "alternative": "Alternative routes",
+        "ridden": "The part you’ve ridden",
+        "riddenOutline": "Outline of the ridden part",
+        "unmapped": "Unmapped stretches of a route",
+        "location": "Your location",
+        "drawn": "Routes you draw with “Plot a route”"
+      },
+      "paths": {
+        "path": "Bike map: bike paths",
+        "quiet": "Bike map: quiet streets",
+        "road": "Bike map: recommended roads",
+        "dirt": "Bike map: dirt roads",
+        "link": "Bike map: bridges & crossings",
+        "walk": "Bike map: pedestrian streets",
+        "danger": "Bike map: dangerous roads",
+        "planned": "Bike map: planned paths"
+      }
     },
-    "mapDark": {
-      "_help": {
-        "route": "Color on a dark map: the selected route.",
-        "alternative": "Color on a dark map: alternative routes.",
-        "ridden": "Color on a dark map: the part you’ve ridden.",
-        "riddenOutline": "Color on a dark map: outline of the ridden part.",
-        "unmapped": "Color on a dark map: unmapped stretches."
+    "pink": {
+      "name": "Pink",
+      "light": {
+        "app": {
+          "accent": "#D6246E",
+          "onAccent": "#FFFFFF",
+          "start": "#12855A",
+          "panel": "#FFFFFF",
+          "subtleFill": "#F2F4F1",
+          "divider": "#DCE1DA",
+          "text": "#1B2A3A",
+          "secondaryText": "#4A5868",
+          "mutedText": "#7D8996",
+          "banner": "#1B2A3A",
+          "bannerText": "#FFFFFF",
+          "offRoute": "#FFB4CC",
+          "controlIcon": "#1B2A3A",
+          "compassNorth": "#D6246E",
+          "compassSouth": "#9AA5B1"
+        },
+        "map": {
+          "route": "#D6246E",
+          "routeOutline": "#FFFFFF",
+          "alternative": "#c8849d",
+          "ridden": "#ecb6cb",
+          "riddenOutline": "#fbeff4",
+          "unmapped": "#8A94A0",
+          "location": "#2F7BEA",
+          "drawn": "#7B3FB6"
+        },
+        "paths": {
+          "path": "#2554C7",
+          "quiet": "#0E9F8E",
+          "road": "#4FA3E3",
+          "dirt": "#B7852B",
+          "link": "#7B3FB6",
+          "walk": "#7E8F4E",
+          "danger": "#E04A3A",
+          "planned": "#E8A100"
+        }
       },
-      "route": "#FF4F8F",
-      "alternative": "#9c6b80",
-      "ridden": "#7d4a5f",
-      "riddenOutline": "#3a2a33",
-      "unmapped": "#8A94A0"
+      "dark": {
+        "app": {
+          "accent": "#FF4F8F",
+          "onAccent": "#FFFFFF",
+          "start": "#2FBF85",
+          "panel": "#1E2833",
+          "subtleFill": "#26323E",
+          "divider": "#36434F",
+          "text": "#E9EEF2",
+          "secondaryText": "#B4BEC8",
+          "mutedText": "#8793A0",
+          "banner": "#E9EEF2",
+          "bannerText": "#1E2833",
+          "offRoute": "#C2185B",
+          "controlIcon": "#E9EEF2",
+          "compassNorth": "#FF4F8F",
+          "compassSouth": "#6B7785"
+        },
+        "map": {
+          "route": "#FF4F8F",
+          "routeOutline": "#FFFFFF",
+          "alternative": "#9c6b80",
+          "ridden": "#7d4a5f",
+          "riddenOutline": "#3a2a33",
+          "unmapped": "#8A94A0",
+          "location": "#2F7BEA",
+          "drawn": "#7B3FB6"
+        },
+        "paths": {
+          "path": "#2554C7",
+          "quiet": "#0E9F8E",
+          "road": "#4FA3E3",
+          "dirt": "#B7852B",
+          "link": "#7B3FB6",
+          "walk": "#7E8F4E",
+          "danger": "#E04A3A",
+          "planned": "#E8A100"
+        }
+      }
     },
-    "pathTypes": {
-      "_help": {
-        "path": "Color of bike paths on the map.",
-        "quiet": "Color of quiet streets on the map.",
-        "road": "Color of recommended roads on the map.",
-        "dirt": "Color of dirt roads on the map.",
-        "link": "Color of bridges & crossings on the map.",
-        "walk": "Color of pedestrian streets on the map.",
-        "danger": "Color of dangerous roads on the map.",
-        "planned": "Color of planned paths on the map."
+    "sunset": {
+      "name": "Sunset",
+      "light": {
+        "app": {
+          "accent": "#E8590C",
+          "onAccent": "#FFFFFF",
+          "start": "#12855A",
+          "panel": "#FFF8F0",
+          "subtleFill": "#F5E8D8",
+          "divider": "#EAD9C6",
+          "text": "#3A2418",
+          "secondaryText": "#6E5444",
+          "mutedText": "#8C7262",
+          "banner": "#3A2418",
+          "bannerText": "#FFF8F0",
+          "offRoute": "#FFC9A3",
+          "controlIcon": "#3A2418",
+          "compassNorth": "#E8590C",
+          "compassSouth": "#B9A28F"
+        },
+        "map": {
+          "route": "#E8590C",
+          "routeOutline": "#FFFDF8",
+          "alternative": "#D9A27C",
+          "ridden": "#F5C9A8",
+          "riddenOutline": "#FFF4EA",
+          "unmapped": "#9A8C80",
+          "location": "#2F7BEA",
+          "drawn": "#7B3FB6"
+        },
+        "paths": {
+          "path": "#2554C7",
+          "quiet": "#0E9F8E",
+          "road": "#4FA3E3",
+          "dirt": "#B7852B",
+          "link": "#7B3FB6",
+          "walk": "#7E8F4E",
+          "danger": "#A3123A",
+          "planned": "#E8A100"
+        }
       },
-      "path": "#2554C7",
-      "quiet": "#0E9F8E",
-      "road": "#4FA3E3",
-      "dirt": "#B7852B",
-      "link": "#7B3FB6",
-      "walk": "#7E8F4E",
-      "danger": "#E04A3A",
-      "planned": "#E8A100"
-    },
-    "appLight": {
-      "_help": {
-        "controlIcon": "Map buttons with light panels: zoom and compass button icons.",
-        "compassNorth": "Map buttons with light panels: north half of the compass needle.",
-        "compassSouth": "Map buttons with light panels: south half of the compass needle."
-      },
-      "controlIcon": "#1B2A3A",
-      "compassNorth": "#D6246E",
-      "compassSouth": "#9AA5B1"
-    },
-    "appDark": {
-      "_help": {
-        "controlIcon": "Map buttons with dark panels: zoom and compass button icons.",
-        "compassNorth": "Map buttons with dark panels: north half of the compass needle.",
-        "compassSouth": "Map buttons with dark panels: south half of the compass needle."
-      },
-      "controlIcon": "#E9EEF2",
-      "compassNorth": "#FF4F8F",
-      "compassSouth": "#6B7785"
+      "dark": {
+        "app": {
+          "accent": "#FF8A3D",
+          "onAccent": "#24140A",
+          "start": "#2FBF85",
+          "panel": "#241A14",
+          "subtleFill": "#2F241C",
+          "divider": "#46362B",
+          "text": "#F6EADF",
+          "secondaryText": "#D2BFAF",
+          "mutedText": "#A08C7C",
+          "banner": "#F6EADF",
+          "bannerText": "#241A14",
+          "offRoute": "#B8430A",
+          "controlIcon": "#F6EADF",
+          "compassNorth": "#FF8A3D",
+          "compassSouth": "#7C6A5C"
+        },
+        "map": {
+          "route": "#FF8A3D",
+          "routeOutline": "#FFF4EA",
+          "alternative": "#B07A55",
+          "ridden": "#7A4A2C",
+          "riddenOutline": "#3A281C",
+          "unmapped": "#8A94A0",
+          "location": "#4A90F0",
+          "drawn": "#9B6BD0"
+        },
+        "paths": {
+          "path": "#2554C7",
+          "quiet": "#0E9F8E",
+          "road": "#4FA3E3",
+          "dirt": "#B7852B",
+          "link": "#7B3FB6",
+          "walk": "#7E8F4E",
+          "danger": "#A3123A",
+          "planned": "#E8A100"
+        }
+      }
     }
   }
 }
