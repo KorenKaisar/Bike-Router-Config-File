@@ -383,6 +383,87 @@
           "planned": "#E8A100"
         }
       }
+    },
+    "lime": {
+      "name": "Lime",
+      "light": {
+        "app": {
+          "accent": "#00DE00",
+          "onAccent": "#2F174D",
+          "start": "#D94749",
+          "panel": "#F2F2F2",
+          "subtleFill": "#E5F5DF",
+          "divider": "#BBBFB9",
+          "text": "#1B2A3A",
+          "secondaryText": "#4A5868",
+          "mutedText": "#7D8996",
+          "banner": "#F2F2F2",
+          "bannerText": "#1B2A3A",
+          "offRoute": "#4A5868",
+          "controlIcon": "#249E5A",
+          "compassNorth": "#218F51",
+          "compassSouth": "#B4C1CF"
+        },
+        "map": {
+          "route": "#00DE00",
+          "routeOutline": "#858585",
+          "alternative": "#BEF5BB",
+          "ridden": "#BEF5BB",
+          "riddenOutline": "#858585",
+          "unmapped": "#8A94A0",
+          "location": "#2F7BEA",
+          "drawn": "#00DE00"
+        },
+        "paths": {
+          "path": "#2554C7",
+          "quiet": "#0E9F8E",
+          "road": "#4FA3E3",
+          "dirt": "#B7852B",
+          "link": "#7B3FB6",
+          "walk": "#7E8F4E",
+          "danger": "#E04A3A",
+          "planned": "#E8A100"
+        }
+      },
+      "dark": {
+        "app": {
+          "accent": "#00B300",
+          "onAccent": "#2F174D",
+          "start": "#F55052",
+          "panel": "#214022",
+          "subtleFill": "#8ABA7A",
+          "divider": "#C8CCC6",
+          "text": "#EDF4FF",
+          "secondaryText": "#CEDCDE",
+          "mutedText": "#D5E8FF",
+          "banner": "#214022",
+          "bannerText": "#CAD0D9",
+          "offRoute": "#CEDCDE",
+          "controlIcon": "#30D479",
+          "compassNorth": "#30D479",
+          "compassSouth": "#B4C1CF"
+        },
+        "map": {
+          "route": "#00DE00",
+          "routeOutline": "#858585",
+          "alternative": "#BEF5BB",
+          "ridden": "#BEF5BB",
+          "riddenOutline": "#858585",
+          "unmapped": "#8A94A0",
+          "location": "#2F7BEA",
+          "drawn": "#00DE00"
+        },
+        "paths": {
+          "path": "#2554C7",
+          "quiet": "#0E9F8E",
+          "road": "#4FA3E3",
+          "dirt": "#B7852B",
+          "link": "#7B3FB6",
+          "walk": "#7E8F4E",
+          "danger": "#E04A3A",
+          "planned": "#E8A100"
+        }
+      }
     }
   }
 }
