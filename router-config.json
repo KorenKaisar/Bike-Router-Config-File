@@ -177,17 +177,20 @@
   },
   "mapBackground": {
     "_help": {
-      "cartoKey": "CARTO basemaps key (empty = OpenStreetMap). Keep it out of configs you share publicly. Also in Settings."
+      "cartoKey": "CARTO basemaps key. Empty = use the key entered in Settings on each device (OpenStreetMap if there is none). Keep keys out of configs you share publicly. Also in Settings.",
+      "darkStreetNames": "Street names on the dark CARTO map: “bright” = the app draws the names in the theme’s colors (light names with a dark outline by default); “carto” = CARTO’s own dark gray names. Also in Settings."
     },
-    "cartoKey": ""
+    "cartoKey": "",
+    "darkStreetNames": "bright"
   },
   "themes": {
     "_about": "Color themes. Each theme has an id (lowercase letters, digits and “-”), a name shown in Settings, and a light and a dark version. Colors a theme leaves out come from Pink. tools/theme-editor.html edits these visually.",
     "_help": {
       "app": {
-        "accent": "Buttons, selected options, the selected route’s bubble and the destination pin",
+        "accent": "Buttons, selected options and the selected route’s bubble",
         "onAccent": "Text and icons on accent-colored buttons",
         "start": "The start point and switches that are on",
+        "end": "The end point (destination)",
         "panel": "Panel and button background",
         "subtleFill": "Soft backgrounds (search fields, highlighted rows)",
         "divider": "Lines between rows and button borders",
@@ -209,7 +212,9 @@
         "riddenOutline": "Outline of the ridden part",
         "unmapped": "Unmapped stretches of a route",
         "location": "Your location",
-        "drawn": "Routes you draw with “Plot a route”"
+        "drawn": "Routes you draw with “Plot a route”",
+        "streetNames": "Street and place names the app draws (dark CARTO map, “bright” names)",
+        "streetNamesOutline": "Outline around those names"
       },
       "paths": {
         "path": "Bike map: bike paths",
@@ -229,6 +234,7 @@
           "accent": "#D6246E",
           "onAccent": "#FFFFFF",
           "start": "#12855A",
+          "end": "#D6246E",
           "panel": "#FFFFFF",
           "subtleFill": "#F2F4F1",
           "divider": "#DCE1DA",
@@ -250,7 +256,9 @@
           "riddenOutline": "#fbeff4",
           "unmapped": "#8A94A0",
           "location": "#2F7BEA",
-          "drawn": "#7B3FB6"
+          "drawn": "#7B3FB6",
+          "streetNames": "#3C4650",
+          "streetNamesOutline": "#FFFFFF"
         },
         "paths": {
           "path": "#2554C7",
@@ -268,6 +276,7 @@
           "accent": "#FF4F8F",
           "onAccent": "#FFFFFF",
           "start": "#2FBF85",
+          "end": "#FF4F8F",
           "panel": "#1E2833",
           "subtleFill": "#26323E",
           "divider": "#36434F",
@@ -289,7 +298,9 @@
           "riddenOutline": "#3a2a33",
           "unmapped": "#8A94A0",
           "location": "#2F7BEA",
-          "drawn": "#7B3FB6"
+          "drawn": "#7B3FB6",
+          "streetNames": "#E6E9EC",
+          "streetNamesOutline": "#0E0E0E"
         },
         "paths": {
           "path": "#2554C7",
@@ -310,6 +321,7 @@
           "accent": "#E8590C",
           "onAccent": "#FFFFFF",
           "start": "#12855A",
+          "end": "#E8590C",
           "panel": "#FFF8F0",
           "subtleFill": "#F5E8D8",
           "divider": "#EAD9C6",
@@ -331,7 +343,9 @@
           "riddenOutline": "#FFF4EA",
           "unmapped": "#9A8C80",
           "location": "#2F7BEA",
-          "drawn": "#7B3FB6"
+          "drawn": "#7B3FB6",
+          "streetNames": "#4A3328",
+          "streetNamesOutline": "#FFF8F0"
         },
         "paths": {
           "path": "#2554C7",
@@ -349,6 +363,7 @@
           "accent": "#FF8A3D",
           "onAccent": "#24140A",
           "start": "#2FBF85",
+          "end": "#FF8A3D",
           "panel": "#241A14",
           "subtleFill": "#2F241C",
           "divider": "#46362B",
@@ -370,7 +385,9 @@
           "riddenOutline": "#3A281C",
           "unmapped": "#8A94A0",
           "location": "#4A90F0",
-          "drawn": "#9B6BD0"
+          "drawn": "#9B6BD0",
+          "streetNames": "#F6EADF",
+          "streetNamesOutline": "#140C07"
         },
         "paths": {
           "path": "#2554C7",
@@ -390,7 +407,8 @@
         "app": {
           "accent": "#00DE00",
           "onAccent": "#2F174D",
-          "start": "#D94749",
+          "start": "#91F293",
+          "end": "#00DE00",
           "panel": "#F2F2F2",
           "subtleFill": "#E5F5DF",
           "divider": "#BBBFB9",
@@ -429,7 +447,8 @@
         "app": {
           "accent": "#00B300",
           "onAccent": "#2F174D",
-          "start": "#F55052",
+          "start": "#85DE87",
+          "end": "#00B300",
           "panel": "#214022",
           "subtleFill": "#8ABA7A",
           "divider": "#C8CCC6",
