@@ -120,14 +120,16 @@
       "extraShare": "…and at most this share longer (0.5 = 50%), whichever is smaller.",
       "minDifferent": "Share of an alternative that must run elsewhere than every other route (0.3 = 30%).",
       "minSection": "Length of the continuous different section an alternative needs, in meters (or a quarter of the trip, if shorter).",
-      "maxCostRatio": "An alternative’s cost under your preference may be at most this many times the recommended route’s."
+      "maxCostRatio": "An alternative’s cost under your preference may be at most this many times the recommended route’s.",
+      "candidates": "How many candidate routes to check when looking for alternatives (best candidates first). More can find alternatives on hard trips but takes a little longer."
     },
     "max": 3,
     "extraKm": 3,
     "extraShare": 0.5,
     "minDifferent": 0.3,
     "minSection": 500,
-    "maxCostRatio": 1.45
+    "maxCostRatio": 1.45,
+    "candidates": 40
   },
   "riding": {
     "_help": {
