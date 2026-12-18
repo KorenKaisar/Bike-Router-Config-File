@@ -140,7 +140,9 @@
       "wrongWayAngle": "Riding more than this many degrees against the route counts as the wrong way…",
       "wrongWayFixes": "…for this many GPS updates in a row.",
       "speedKmh": "Your usual speed, for time estimates, in km/h. Also in Settings.",
-      "speedGaugeSeconds": "How often the speed gauge updates, in seconds."
+      "speedGaugeSeconds": "How often the speed gauge updates, in seconds.",
+      "rideLog": "Record a log of each ride on this device: the GPS track, the routes you were shown and what happened on the way. Settings → Ride logs saves one as a file. Nothing is sent anywhere. Also in Settings.",
+      "rideLogHideEnds": "Leave the first and last 300 m out of saved ride-log files, to keep home and work addresses private. Also in Settings."
     },
     "zoom": 18.3,
     "tilt": 50,
@@ -149,7 +151,9 @@
     "wrongWayAngle": 110,
     "wrongWayFixes": 3,
     "speedKmh": 18,
-    "speedGaugeSeconds": 3
+    "speedGaugeSeconds": 3,
+    "rideLog": true,
+    "rideLogHideEnds": false
   },
   "guidance": {
     "_help": {
