@@ -44,7 +44,10 @@
           "planned": "“safest”: cost per meter of planned paths (1 = a bike path).",
           "unmappedFactor": "“safest”: cost per meter of an unmapped connection.",
           "unmappedFixed": "“safest”: extra cost per unmapped connection, in meters.",
-          "turn": "“safest”: cost of a sharp turn, in meters (1.5× for very sharp turns)."
+          "turn": "“safest”: cost of a sharp turn, in meters (1.5× for very sharp turns).",
+          "busyCrossing": "“safest”: cost of each busy crossing, in meters (usually a wait at the lights): crossing a road the bike map marks as dangerous, or hopping between the paths on the two sides of a road. Riding along a road, or over a bridge or underpass, doesn’t count.",
+          "trafficLight": "“safest”: cost of each traffic light on the route, in meters (needs extras.json; on your rides a light meant a stop about 3 times in 10, ≈14 s on average).",
+          "climb": "“safest”: cost of each meter of climbing, in meters (needs extras.json; slopes under 1% don’t count)."
         },
         "path": 1,
         "quiet": 1.15,
@@ -56,7 +59,10 @@
         "planned": 1.3,
         "unmappedFactor": 3.5,
         "unmappedFixed": 60,
-        "turn": 40
+        "turn": 40,
+        "busyCrossing": 150,
+        "trafficLight": 70,
+        "climb": 12
       },
       "balanced": {
         "_help": {
@@ -70,7 +76,10 @@
           "planned": "“balanced”: cost per meter of planned paths (1 = a bike path).",
           "unmappedFactor": "“balanced”: cost per meter of an unmapped connection.",
           "unmappedFixed": "“balanced”: extra cost per unmapped connection, in meters.",
-          "turn": "“balanced”: cost of a sharp turn, in meters (1.5× for very sharp turns)."
+          "turn": "“balanced”: cost of a sharp turn, in meters (1.5× for very sharp turns).",
+          "busyCrossing": "“balanced”: cost of each busy crossing, in meters (usually a wait at the lights): crossing a road the bike map marks as dangerous, or hopping between the paths on the two sides of a road. Riding along a road, or over a bridge or underpass, doesn’t count.",
+          "trafficLight": "“balanced”: cost of each traffic light on the route, in meters (needs extras.json; on your rides a light meant a stop about 3 times in 10, ≈14 s on average).",
+          "climb": "“balanced”: cost of each meter of climbing, in meters (needs extras.json; slopes under 1% don’t count)."
         },
         "path": 1,
         "quiet": 1.05,
@@ -82,7 +91,10 @@
         "planned": 1.2,
         "unmappedFactor": 2,
         "unmappedFixed": 30,
-        "turn": 30
+        "turn": 30,
+        "busyCrossing": 100,
+        "trafficLight": 70,
+        "climb": 12
       },
       "shortest": {
         "_help": {
@@ -96,7 +108,10 @@
           "planned": "“shortest”: cost per meter of planned paths (1 = a bike path).",
           "unmappedFactor": "“shortest”: cost per meter of an unmapped connection.",
           "unmappedFixed": "“shortest”: extra cost per unmapped connection, in meters.",
-          "turn": "“shortest”: cost of a sharp turn, in meters (1.5× for very sharp turns)."
+          "turn": "“shortest”: cost of a sharp turn, in meters (1.5× for very sharp turns).",
+          "busyCrossing": "“shortest”: cost of each busy crossing, in meters (usually a wait at the lights): crossing a road the bike map marks as dangerous, or hopping between the paths on the two sides of a road. Riding along a road, or over a bridge or underpass, doesn’t count.",
+          "trafficLight": "“shortest”: cost of each traffic light on the route, in meters (needs extras.json; on your rides a light meant a stop about 3 times in 10, ≈14 s on average).",
+          "climb": "“shortest”: cost of each meter of climbing, in meters (needs extras.json; slopes under 1% don’t count)."
         },
         "path": 1,
         "quiet": 1,
@@ -108,7 +123,10 @@
         "planned": 1,
         "unmappedFactor": 1.3,
         "unmappedFixed": 10,
-        "turn": 12
+        "turn": 12,
+        "busyCrossing": 40,
+        "trafficLight": 40,
+        "climb": 6
       }
     },
     "unmappedLengthEstimate": 1.25
@@ -139,6 +157,14 @@
       "offRouteMax": "…or up to this distance when the GPS is imprecise.",
       "wrongWayAngle": "Riding more than this many degrees against the route counts as the wrong way…",
       "wrongWayFixes": "…for this many GPS updates in a row.",
+      "offRouteUnmapped": "Before you reach the bike map at the start of a ride, and close to the destination when the route ends on unmapped streets, you count as off the route only beyond this distance, in meters (you may take other local streets).",
+      "uTurnCost": "Rerouting: extra cost of a new route that begins by turning you around, in meters. Once you ignore a turn-around, it isn’t offered again until you follow a route for a while.",
+      "rerouteStick": "Rerouting: cost factor for the route you were following (below 1 = prefer to rejoin it rather than switch to a different way).",
+      "crossingWaitSec": "Time estimates: expected wait at each busy crossing without a traffic light (see busyCrossing), in seconds.",
+      "lightWaitSec": "Time estimates: expected wait per traffic light on the route, in seconds (on your rides: a stop about 3 times in 10, ≈48 s each).",
+      "slopeSpeed": "Time estimates: slower uphill and a little faster downhill (needs extras.json).",
+      "blockedMeters": "“Blocked ahead” avoids this many meters of the route ahead of you…",
+      "blockedHours": "…for this many hours (on this device).",
       "speedKmh": "Your usual speed, for time estimates, in km/h. Also in Settings.",
       "speedGaugeSeconds": "How often the speed gauge updates, in seconds.",
       "rideLog": "Record a log of each ride on this device: the GPS track, the routes you were shown and what happened on the way. Settings → Ride logs saves one as a file. Nothing is sent anywhere. Also in Settings.",
@@ -150,6 +176,14 @@
     "offRouteMax": 80,
     "wrongWayAngle": 110,
     "wrongWayFixes": 3,
+    "offRouteUnmapped": 250,
+    "uTurnCost": 150,
+    "rerouteStick": 0.85,
+    "crossingWaitSec": 30,
+    "lightWaitSec": 14,
+    "slopeSpeed": true,
+    "blockedMeters": 200,
+    "blockedHours": 12,
     "speedKmh": 18,
     "speedGaugeSeconds": 3,
     "rideLog": true,
